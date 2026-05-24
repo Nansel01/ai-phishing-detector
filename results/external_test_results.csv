@@ -1,0 +1,21 @@
+text,label,prediction,safe_probability,phishing_probability,correct
+"Hello Anna, please find attached the agenda for tomorrow's meeting. Let me know if you have any comments.",0,0,0.9999532699584961,4.669540794566274e-05,True
+"Hi team, the project deadline has been moved to Friday. Please update your reports before the end of the week.",0,0,0.9999256134033203,7.442644709954038e-05,True
+"Dear colleague, the monthly performance report is ready for review in the shared folder.",0,0,0.9999570846557617,4.29217325290665e-05,True
+"Good afternoon, I confirm our meeting for Monday at 11 AM. Best regards.",0,0,0.9998176693916321,0.0001823521888582036,True
+Please review the attached invoice and let me know if any correction is needed.,0,0,0.9998419284820557,0.00015806064766366035,True
+"Hello, your requested document has been uploaded to the internal portal.",0,1,0.0033910658676177263,0.9966089725494385,False
+"Team, please remember to submit your weekly updates before 5 PM today.",0,0,0.9996209144592285,0.0003790129267144948,True
+"Dear Michael, thank you for your message. I will check the document and reply tomorrow.",0,0,0.9997766613960266,0.00022332670050673187,True
+"Hi John, the conference room has been booked for the strategy meeting.",0,0,0.99996018409729,3.9783819374861196e-05,True
+Please find the updated schedule for the next training session attached.,0,0,0.9998403787612915,0.00015959340089466423,True
+URGENT: Your bank account has been suspended. Verify your login details immediately to restore access.,1,1,9.35192801989615e-05,0.9999064207077026,True
+"Dear user, your Microsoft 365 mailbox is full. Sign in now to avoid permanent account deactivation.",1,1,0.00019667111337184906,0.999803364276886,True
+Congratulations! You have won a gift card. Enter your email password and banking details to claim it.,1,1,0.0010499851778149605,0.9989500641822815,True
+We detected unusual activity on your PayPal account. Confirm your identity immediately to prevent closure.,1,1,8.604617323726416e-05,0.9999139308929443,True
+Your company password expires today. Click the verification link and enter your credentials.,1,1,0.0024514473043382168,0.997548520565033,True
+Security alert: your account will be blocked in 24 hours unless you confirm your login information.,1,1,0.0007906495011411607,0.9992092847824097,True
+Your package delivery failed. Pay a small redelivery fee and provide your card details.,1,1,0.0001828633830882609,0.9998171925544739,True
+Important notice: your salary payment is on hold. Open the secure document and verify your account.,1,1,0.00024850029149092734,0.9997515082359314,True
+Your cloud storage subscription has expired. Update your payment details immediately.,1,1,0.009250900708138943,0.9907490611076355,True
+Final warning: unauthorized login detected. Confirm your username and password now.,1,1,0.002882324857637286,0.9971176385879517,True

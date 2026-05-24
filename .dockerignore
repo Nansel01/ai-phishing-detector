@@ -1,0 +1,10 @@
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+.git/
+notebooks/
+data/raw/
+data/final_dataset.csv
+data/final_balanced.csv
+models/checkpoint-*
